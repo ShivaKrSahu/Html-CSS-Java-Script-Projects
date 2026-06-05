@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Weather Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="app">
+
+    <!-- Top Bar -->
+    <div class="top-bar">
+      <label class="toggle">
+        <input type="checkbox" id="darkModeToggle">
+        <span>Dark Mode</span>
+      </label>
+
+      <input type="text" id="cityInput" placeholder="Search for your preferred city...">
+
+      <button onclick="getLocationWeather()">📍 Current Location</button>
+    </div>
+
+    <!-- Main Cards -->
+    <div class="grid">
+
+      <!-- Time Card -->
+      <div class="card time-card">
+        <h2 id="city">City</h2>
+        <h1 id="time">00:00</h1>
+        <p id="date">Date</p>
+      </div>
+
+      <!-- Weather Card -->
+      <div class="card weather-card">
+        <h1 id="temp">--°C</h1>
+        <p id="feelsLike">Feels like --°C</p>
+
+        <div class="weather-main">
+          <img id="icon" src="">
+          <h2 id="condition">---</h2>
+        </div>
+
+        <div class="details">
+          <p>Humidity: <span id="humidity"></span></p>
+          <p>Wind: <span id="wind"></span></p>
+          <p>Pressure: <span id="pressure"></span></p>
+          <p>UV: <span id="uv"></span></p>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Forecast -->
+    <div class="forecast">
+      <div class="card" id="daily"></div>
+      <div class="card" id="hourly"></div>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
